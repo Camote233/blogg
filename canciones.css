@@ -1,0 +1,141 @@
+body{
+    
+    font-family: "Sofia", cursive;
+    color: #ffffff;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.8), 
+    0 0 20px rgba(255, 255, 255, 0.6),
+    0 0 30px rgba(255, 255, 255, 0.4); /* Efecto de iluminado */
+    background-image: url(Imagenes/mooon.gif);
+    background-position:center,center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    
+    
+
+}
+.titu h1{
+font-family: "Sofia", cursive;
+color: #ffffff;
+text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+text-shadow: 0 0 10px rgba(255, 255, 255, 0.8), 
+0 0 20px rgba(255, 255, 255, 0.6),
+0 0 30px rgba(255, 255, 255, 0.4); /* Efecto de iluminado */
+text-align: center;
+font-size: 50px;
+
+}
+
+
+.Playlist{
+width: 500px;
+background:rgba(152, 135, 225, 0.4);
+margin: 0 auto;
+margin-top: 4%;
+padding:20px;
+color: white;
+text-align: center;
+border-radius: 15px;
+}
+.Poemas{
+width: 500px;
+background:rgba(152, 135, 225, 0.4);
+margin: 0 auto;
+margin-top: 4%;
+padding:20px;
+color: white;
+text-align: center;
+border-radius: 15px;
+}
+.contenido2{
+width: 500px;
+background:rgba(152, 135, 225, 0.4);
+margin: 0 auto;
+margin-top: 4%;
+padding:20px;
+color: white;
+text-align: center;
+border-radius: 15px;
+}
+.sisi{
+width: 500px;
+background:rgba(152, 135, 225, 0.4);
+margin: 0 auto;
+margin-top: 4%;
+padding:30px;
+color: white;
+text-align: center;
+border-radius: 30px;
+
+
+}
+.sisi h1{
+text-align: center;
+font-size: 40px;
+}
+.nickiii{
+width: 500px;
+background:rgba(152, 135, 225, 0.4);
+margin: 0 auto;
+margin-top: 4%;
+padding:30px;
+color: white;
+text-align: center;
+border-radius: 30px;
+
+
+}
+.nickiii h1{
+text-align: center;
+font-size: 40px;
+}
+
+.morat{
+width: 500px;
+background:rgba(152, 135, 225, 0.4);
+margin: 0 auto;
+margin-top: 4%;
+padding:30px;
+color: white;
+text-align: center;
+border-radius: 30px;
+
+
+}
+.morat  h1{
+text-align: center;
+font-size: 40px;
+}
+.veneno{
+width: 500px;
+background:rgba(152, 135, 225, 0.4);
+margin: 0 auto;
+margin-top: 4%;
+padding:30px;
+color: white;
+text-align: center;
+border-radius: 30px;
+
+
+}
+.veneno  h1{
+text-align: center;
+font-size: 40px;
+}
+.nadad{
+width: 500px;
+background:rgba(152, 135, 225, 0.4);
+margin: 0 auto;
+margin-top: 4%;
+padding:30px;
+color: white;
+text-align: center;
+border-radius: 30px;
+
+
+}
+.nadad  h1{
+text-align: center;
+font-size: 40px;
+}

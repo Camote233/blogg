@@ -1,0 +1,97 @@
+body{
+    font-family: "Sofia", cursive;
+    color: #ffffff;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.8), 
+    0 0 20px rgba(255, 255, 255, 0.6),
+    0 0 30px rgba(255, 255, 255, 0.4); /* Efecto de iluminado */
+    background-image: url(Imagenes/mooon.gif);
+    background-position:center,center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+
+}
+.menu{
+    list-style: none;
+    padding: 0;
+    background:#040433;
+    width: 90%;
+    max-height: 1000px;
+    margin: auto;
+
+}
+.menu li a{
+    text-decoration: none;
+    color: antiquewhite;
+    font-size: 20px;
+    padding: 20px;
+    display: block;
+}
+.menu li{
+    display: inline-block;
+    text-align: center;  
+}
+.menu li a:hover {
+    background: #c7b7d8;
+}
+h1{
+    font-size: 50px;
+    
+    text-align: center;
+}
+.contenido{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.txt{
+    margin-right:50px;
+}
+.estrella{
+    width: 100px;
+    height: 100px;
+}
+.sisi{
+    width: 500px;
+    background:rgba(0, 0, 0, 0.4);
+    margin: 0 auto;
+    margin-top: 4%;
+    padding:20px;
+    color: white;
+    text-align: center;
+    border-radius: 15px;
+
+}
+.yosi{
+    border-radius: 50%;
+
+}
+.sisi h1{
+    font-size: 50px;
+    letter-spacing: 7px;
+    font-weight: 100;
+    margin: 30px 0 20px;
+
+}
+.sisi p{
+    text-align: justify;
+}
+.sisi ul{
+    list-style: none;
+    margin-top: 20px;
+}
+.sisi ul li{
+    display: inline-block;
+}
+.sisi ul a{
+color: #000000;
+font-size: 45px;
+padding:10px 5px;
+display: block;
+transition: all 0.5s ease-in-out;
+}
+.sisi ul a:hover {
+    color:#ffffff;
+    transform: scale(1.1);
+}
